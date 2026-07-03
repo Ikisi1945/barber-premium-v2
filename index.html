@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Gentleman's Cut — New York's premier luxury barber lounge. Precision cuts, hot towel shaves, and bespoke grooming by master craftsmen.">
+  <meta name="theme-color" content="#070707">
+  <meta property="og:title" content="Gentleman's Cut | Luxury Barber Lounge">
+  <meta property="og:description" content="Where tradition meets refinement. Book your appointment at the city's most exclusive barber lounge.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/hero.png">
+  <title>Gentleman's Cut — Luxury Barber Lounge</title>
+  <link rel="icon" href="images/hero.webp" type="image/webp">
+  <link rel="preload" as="image" href="images/hero-1280.avif" type="image/avif" imagesrcset="images/hero-640.avif 640w, images/hero-960.avif 960w, images/hero-1280.avif 1280w, images/hero-1920.avif 1920w" imagesizes="100vw">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BarberShop","name":"Gentleman's Cut","image":"images/hero.png","telephone":"+1-212-555-1234","email":"hello@gentlemanscut.com","address":{"@type":"PostalAddress","streetAddress":"742 Madison Avenue","addressLocality":"New York","addressRegion":"NY","postalCode":"10065","addressCountry":"US"},"aggregateRating":{"@type":"AggregateRating","ratingValue":"4.9","reviewCount":"127"},"priceRange":"$$$"}
+  </script>
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <div class="page-transition" id="pageTransition" aria-hidden="true"></div>
+
+  <div class="cursor" id="cursor" aria-hidden="true"><span class="cursor__dot"></span><span class="cursor__ring"></span></div>
+
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <span class="loader__mark">GC</span>
+      <span class="loader__text">Gentleman's Cut</span>
+      <div class="loader__bar"><span id="loaderProgress"></span></div>
+    </div>
+  </div>
+
+  <header class="header" id="header">
+    <nav class="nav container" aria-label="Primary">
+      <ul class="nav__group nav__group--left">
+        <li><a href="#story">Story</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#team">Team</a></li>
+      </ul>
+      <a href="#hero" class="nav__brand" aria-label="Gentleman's Cut home">
+        <span class="nav__brand-mark">GC</span>
+        <span class="nav__brand-name">Gentleman's Cut</span>
+      </a>
+      <ul class="nav__group nav__group--right">
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#booking" class="btn btn--gold btn--sm nav__cta">Book</a>
+      <button class="nav__toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navDrawer" aria-label="Open menu"><span></span><span></span></button>
+    </nav>
+    <div class="nav__drawer" id="navDrawer" aria-hidden="true">
+      <ul>
+        <li><a href="#story">Story</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#team">Team</a></li>
+        <li><a href="#transformations">Before &amp; After</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#instagram">Instagram</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#booking" class="btn btn--gold">Book Now</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- HERO -->
+    <section class="hero" id="hero" aria-label="Introduction">
+      <div class="hero__media parallax" data-speed="0.15">
+        <picture class="media media--hero">
+          <source type="image/avif" srcset="images/hero-640.avif 640w, images/hero-960.avif 960w, images/hero-1280.avif 1280w, images/hero-1920.avif 1920w" sizes="100vw">
+          <source type="image/webp" srcset="images/hero-640.webp 640w, images/hero-960.webp 960w, images/hero-1280.webp 1280w, images/hero-1920.webp 1920w" sizes="100vw">
+          <img src="images/hero.png" alt="Luxury barber lounge interior with leather chairs and warm lighting" width="1920" height="1280" fetchpriority="high" decoding="async">
+        </picture>
+        <div class="hero__grade"></div>
+        <div class="hero__grain" aria-hidden="true"></div>
+      </div>
+      <div class="hero__content container">
+        <p class="eyebrow split-text" data-split>Est. 2018 · Madison Avenue</p>
+        <h1 class="hero__title">
+          <span class="split-line"><span class="split-text" data-split>The Art of</span></span>
+          <span class="split-line split-line--gold"><span class="split-text" data-split>Gentleman's Cut</span></span>
+        </h1>
+        <p class="hero__lede reveal" data-reveal="up">Precision grooming for gentlemen who demand excellence.</p>
+        <div class="hero__actions reveal" data-reveal="up" data-delay="2">
+          <a href="#booking" class="btn btn--gold magnetic">Reserve Your Chair</a>
+          <a href="#services" class="btn btn--line magnetic">Explore Services</a>
+        </div>
+      </div>
+      <div class="hero__scroll" aria-hidden="true"><span>Scroll</span><i></i></div>
+    </section>
+
+    <!-- ABOUT + STATS -->
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div class="container about__layout">
+        <div class="about__media reveal-mask" data-reveal="clip">
+          <span class="section-index" aria-hidden="true">01</span>
+          <picture class="media media--portrait">
+            <source type="image/avif" srcset="images/about.avif">
+            <source type="image/webp" srcset="images/about.webp">
+            <img src="images/about.png" alt="Master barber performing a precision cut" width="900" height="1200" loading="lazy" decoding="async">
+          </picture>
+        </div>
+        <div class="about__copy">
+          <span class="eyebrow reveal" data-reveal="up">Our Philosophy</span>
+          <h2 id="about-title" class="display reveal" data-reveal="up" data-delay="1">Crafted for the <em>discerning</em></h2>
+          <p class="lead reveal" data-reveal="up" data-delay="2">A sanctuary where old-world craftsmanship meets contemporary luxury — every detail curated for the modern gentleman.</p>
+          <div class="stats reveal-stagger" data-reveal="stagger">
+            <div class="stat"><span class="stat__num" data-count="8" data-suffix="+">0</span><span class="stat__label">Years</span></div>
+            <div class="stat"><span class="stat__num" data-count="12" data-suffix="K">0</span><span class="stat__label">Clients</span></div>
+            <div class="stat"><span class="stat__num" data-count="4" data-suffix="">0</span><span class="stat__label">Masters</span></div>
+            <div class="stat"><span class="stat__num" data-count="98" data-suffix="%">0</span><span class="stat__label">Satisfaction</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section class="timeline section section--elevated" id="story" aria-labelledby="story-title">
+      <div class="container">
+        <header class="section-head reveal" data-reveal="up">
+          <span class="eyebrow">Heritage</span>
+          <h2 id="story-title" class="display">Our <em>Story</em></h2>
+        </header>
+        <div class="timeline__track reveal-stagger" data-reveal="stagger">
+          <article class="timeline__item">
+            <picture class="media media--timeline"><source type="image/avif" srcset="images/timeline-1.avif"><source type="image/webp" srcset="images/timeline-1.webp"><img src="images/timeline-1.png" alt="" width="800" height="600" loading="lazy" decoding="async"></picture>
+            <div class="timeline__body"><time datetime="2018">2018</time><h3>Founded</h3><p>Opened our Madison Avenue lounge with a vision of elevated men's grooming.</p></div>
+          </article>
+          <article class="timeline__item">
+            <picture class="media media--timeline"><source type="image/avif" srcset="images/timeline-2.avif"><source type="image/webp" srcset="images/timeline-2.webp"><img src="images/timeline-2.png" alt="" width="800" height="600" loading="lazy" decoding="async"></picture>
+            <div class="timeline__body"><time datetime="2020">2020</time><h3>Expansion</h3><p>Added private suites and expanded our master barber team to four craftsmen.</p></div>
+          </article>
+          <article class="timeline__item">
+            <picture class="media media--timeline"><source type="image/avif" srcset="images/timeline-3.avif"><source type="image/webp" srcset="images/timeline-3.webp"><img src="images/timeline-3.png" alt="" width="800" height="600" loading="lazy" decoding="async"></picture>
+            <div class="timeline__body"><time datetime="2023">2023</time><h3>Recognition</h3><p>Named Best Luxury Barbershop by NYC Grooming Awards two years running.</p></div>
+          </article>
+          <article class="timeline__item">
+            <picture class="media media--timeline"><source type="image/avif" srcset="images/timeline-4.avif"><source type="image/webp" srcset="images/timeline-4.webp"><img src="images/timeline-4.png" alt="" width="800" height="600" loading="lazy" decoding="async"></picture>
+            <div class="timeline__body"><time datetime="2026">2026</time><h3>Legacy</h3><p>Continuing the tradition of excellence for the next generation of gentlemen.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <header class="section-head section-head--row reveal" data-reveal="up">
+          <div><span class="eyebrow">Offerings</span><h2 id="services-title" class="display">Signature <em>Services</em></h2></div>
+          <p class="section-head__note">Every service begins with a consultation and ends with uncompromising detail.</p>
+        </header>
+        <div class="services__grid reveal-stagger" data-reveal="stagger">
+          <article class="service hover-card">
+            <picture class="media media--service"><source type="image/avif" srcset="images/service-cut.avif"><source type="image/webp" srcset="images/service-cut.webp"><img src="images/service-cut.png" alt="Signature gentleman's haircut" width="800" height="1000" loading="lazy" decoding="async"></picture>
+            <div class="service__body"><span class="service__index">01</span><h3>Signature Cut</h3><p>Precision scissor work tailored to your face shape.</p><span class="service__meta">45 min · from $55</span></div>
+          </article>
+          <article class="service hover-card">
+            <picture class="media media--service"><source type="image/avif" srcset="images/service-shave.avif"><source type="image/webp" srcset="images/service-shave.webp"><img src="images/service-shave.png" alt="Hot towel straight razor shave" width="800" height="1000" loading="lazy" decoding="async"></picture>
+            <div class="service__body"><span class="service__index">02</span><h3>Hot Towel Shave</h3><p>Traditional straight-razor ritual with aromatic oils.</p><span class="service__meta">40 min · from $45</span></div>
+          </article>
+          <article class="service hover-card">
+            <picture class="media media--service"><source type="image/avif" srcset="images/service-beard.avif"><source type="image/webp" srcset="images/service-beard.webp"><img src="images/service-beard.png" alt="Beard sculpting service" width="800" height="1000" loading="lazy" decoding="async"></picture>
+            <div class="service__body"><span class="service__index">03</span><h3>Beard Sculpt</h3><p>Expert shaping, conditioning, and styling.</p><span class="service__meta">30 min · from $35</span></div>
+          </article>
+          <article class="service hover-card">
+            <picture class="media media--service"><source type="image/avif" srcset="images/service-ritual.avif"><source type="image/webp" srcset="images/service-ritual.webp"><img src="images/service-ritual.png" alt="The Gentleman's Ritual full experience" width="800" height="1000" loading="lazy" decoding="async"></picture>
+            <div class="service__body"><span class="service__index">04</span><h3>The Ritual</h3><p>Cut, shave, facial, and complimentary whiskey.</p><span class="service__meta">90 min · $150</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- BEFORE / AFTER -->
+    <section class="transform section section--elevated" id="transformations" aria-labelledby="transform-title">
+      <div class="container">
+        <header class="section-head reveal" data-reveal="up">
+          <span class="eyebrow">Transformations</span>
+          <h2 id="transform-title" class="display">Before &amp; <em>After</em></h2>
+        </header>
+        <div class="compare reveal" data-reveal="up" data-delay="1">
+          <div class="compare__slider" id="compare1">
+            <picture class="media media--compare"><source type="image/avif" srcset="images/after-1.avif"><source type="image/webp" srcset="images/after-1.webp"><img src="images/after-1.png" alt="After grooming result" width="900" height="675" loading="lazy" decoding="async"></picture>
+            <div class="compare__before">
+              <picture class="media media--compare"><source type="image/avif" srcset="images/before-1.avif"><source type="image/webp" srcset="images/before-1.webp"><img src="images/before-1.png" alt="Before grooming" width="900" height="675" loading="lazy" decoding="async"></picture>
+            </div>
+            <input type="range" class="compare__input" min="0" max="100" value="50" aria-label="Drag to compare before and after">
+            <span class="compare__handle" aria-hidden="true"></span>
+          </div>
+          <div class="compare__slider" id="compare2">
+            <picture class="media media--compare"><source type="image/avif" srcset="images/after-2.avif"><source type="image/webp" srcset="images/after-2.webp"><img src="images/after-2.png" alt="After beard sculpt result" width="900" height="675" loading="lazy" decoding="async"></picture>
+            <div class="compare__before">
+              <picture class="media media--compare"><source type="image/avif" srcset="images/before-2.avif"><source type="image/webp" srcset="images/before-2.webp"><img src="images/before-2.png" alt="Before beard sculpt" width="900" height="675" loading="lazy" decoding="async"></picture>
+            </div>
+            <input type="range" class="compare__input" min="0" max="100" value="50" aria-label="Drag to compare before and after">
+            <span class="compare__handle" aria-hidden="true"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TEAM -->
+    <section class="team section" id="team" aria-labelledby="team-title">
+      <div class="container">
+        <header class="section-head reveal" data-reveal="up"><span class="eyebrow">Craftsmen</span><h2 id="team-title" class="display">Meet the <em>Team</em></h2></header>
+        <div class="team__grid reveal-stagger" data-reveal="stagger">
+          <article class="team-card hover-card">
+            <picture class="media media--team"><source type="image/avif" srcset="images/team-alex.avif"><source type="image/webp" srcset="images/team-alex.webp"><img src="images/team-alex.png" alt="Alexander Reed, Master Barber" width="800" height="1000" loading="lazy" decoding="async"></picture>
+            <div class="team-card__info"><h3>Alexander Reed</h3><p>Master Barber · Founder</p></div>
+          </article>
+          <article class="team-card hover-card">
+            <picture class="media media--team"><source type="image/avif" srcset="images/team-marco.avif"><source type="image/webp" srcset="images/team-marco.webp"><img src="images/team-marco.png" alt="Marco Silva, Senior Barber" width="800" height="1000" loading="lazy" decoding="async"></picture>
+            <div class="team-card__info"><h3>Marco Silva</h3><p>Senior Barber · Shave Specialist</p></div>
+          </article>
+          <article class="team-card hover-card">
+            <picture class="media media--team"><source type="image/avif" srcset="images/team-ethan.avif"><source type="image/webp" srcset="images/team-ethan.webp"><img src="images/team-ethan.png" alt="Ethan Brooks, Style Director" width="800" height="1000" loading="lazy" decoding="async"></picture>
+            <div class="team-card__info"><h3>Ethan Brooks</h3><p>Style Director</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section class="products section section--elevated" id="products" aria-labelledby="products-title">
+      <div class="container">
+        <header class="section-head section-head--row reveal" data-reveal="up">
+          <div><span class="eyebrow">Curated</span><h2 id="products-title" class="display">Luxury <em>Products</em></h2></div>
+          <p class="section-head__note">Artisan grooming products used in-house and available for purchase.</p>
+        </header>
+        <div class="products__grid reveal-stagger" data-reveal="stagger">
+          <article class="product hover-card"><picture class="media media--product"><source type="image/avif" srcset="images/product-1.avif"><source type="image/webp" srcset="images/product-1.webp"><img src="images/product-1.png" alt="Crown Shaving Co. premium oil" width="700" height="875" loading="lazy" decoding="async"></picture><h3>Crown Shaving Co.</h3><p>Signature beard oil</p><span>$48</span></article>
+          <article class="product hover-card"><picture class="media media--product"><source type="image/avif" srcset="images/product-2.avif"><source type="image/webp" srcset="images/product-2.webp"><img src="images/product-2.png" alt="Reuzel pomade" width="700" height="875" loading="lazy" decoding="async"></picture><h3>Reuzel Pomade</h3><p>High-sheen classic hold</p><span>$32</span></article>
+          <article class="product hover-card"><picture class="media media--product"><source type="image/avif" srcset="images/product-3.avif"><source type="image/webp" srcset="images/product-3.webp"><img src="images/product-3.png" alt="Baxter clay pomade" width="700" height="875" loading="lazy" decoding="async"></picture><h3>Baxter Clay</h3><p>Matte texture paste</p><span>$28</span></article>
+          <article class="product hover-card"><picture class="media media--product"><source type="image/avif" srcset="images/product-4.avif"><source type="image/webp" srcset="images/product-4.webp"><img src="images/product-4.png" alt="Artisan grooming oil" width="700" height="875" loading="lazy" decoding="async"></picture><h3>Artisan Oil</h3><p>Nourishing scalp treatment</p><span>$54</span></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRICING -->
+    <section class="pricing section" id="pricing" aria-labelledby="pricing-title">
+      <div class="container">
+        <header class="section-head section-head--center reveal" data-reveal="up"><span class="eyebrow">Investment</span><h2 id="pricing-title" class="display">Pricing</h2></header>
+        <div class="pricing__grid reveal-stagger" data-reveal="stagger">
+          <article class="tier hover-card"><h3>Essential</h3><p class="tier__price"><sup>$</sup>55</p><ul><li>Signature Cut</li><li>Hot Towel Finish</li><li>Styling Product</li></ul><a href="#booking" class="btn btn--line btn--block">Select</a></article>
+          <article class="tier tier--featured hover-card"><span class="tier__badge">Popular</span><h3>Prestige</h3><p class="tier__price"><sup>$</sup>95</p><ul><li>Signature Cut</li><li>Hot Towel Shave</li><li>Beard Sculpt</li><li>Complimentary Drink</li></ul><a href="#booking" class="btn btn--gold btn--block">Select</a></article>
+          <article class="tier hover-card"><h3>Sovereign</h3><p class="tier__price"><sup>$</sup>150</p><ul><li>The Full Ritual</li><li>Scalp Treatment</li><li>Private Suite</li><li>Take-home Kit</li></ul><a href="#booking" class="btn btn--line btn--block">Select</a></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="gallery section section--elevated" id="gallery" aria-labelledby="gallery-title">
+      <div class="container"><header class="section-head reveal" data-reveal="up"><span class="eyebrow">Atmosphere</span><h2 id="gallery-title" class="display">Visual <em>Journey</em></h2></header></div>
+      <div class="gallery__grid reveal-stagger" data-reveal="stagger" id="galleryGrid">
+        <button type="button" class="gallery__cell gallery__cell--tall" data-lightbox="0" aria-label="View Heritage Tools"><picture class="media"><source type="image/avif" srcset="images/gallery-tools.avif"><source type="image/webp" srcset="images/gallery-tools.webp"><img src="images/gallery-tools.png" alt="Heritage barber tools" width="900" height="1200" loading="lazy" decoding="async" data-full="images/gallery-tools.png"></picture><span>Heritage Tools</span></button>
+        <button type="button" class="gallery__cell" data-lightbox="1" aria-label="View The Chair"><picture class="media"><source type="image/avif" srcset="images/gallery-chair.avif"><source type="image/webp" srcset="images/gallery-chair.webp"><img src="images/gallery-chair.png" alt="Premium leather chair" width="900" height="675" loading="lazy" decoding="async" data-full="images/gallery-chair.png"></picture><span>The Chair</span></button>
+        <button type="button" class="gallery__cell gallery__cell--wide" data-lightbox="2" aria-label="View The Lounge"><picture class="media"><source type="image/avif" srcset="images/gallery-lounge.avif"><source type="image/webp" srcset="images/gallery-lounge.webp"><img src="images/gallery-lounge.png" alt="Barber lounge interior" width="1600" height="900" loading="lazy" decoding="async" data-full="images/gallery-lounge.png"></picture><span>The Lounge</span></button>
+        <button type="button" class="gallery__cell" data-lightbox="3" aria-label="View In Session"><picture class="media"><source type="image/avif" srcset="images/gallery-session.avif"><source type="image/webp" srcset="images/gallery-session.webp"><img src="images/gallery-session.png" alt="Barber in session" width="900" height="675" loading="lazy" decoding="async" data-full="images/gallery-session.png"></picture><span>In Session</span></button>
+        <button type="button" class="gallery__cell gallery__cell--tall" data-lightbox="4" aria-label="View The Result"><picture class="media"><source type="image/avif" srcset="images/gallery-result.avif"><source type="image/webp" srcset="images/gallery-result.webp"><img src="images/gallery-result.png" alt="Finished gentleman's style" width="900" height="1200" loading="lazy" decoding="async" data-full="images/gallery-result.png"></picture><span>The Result</span></button>
+        <button type="button" class="gallery__cell" data-lightbox="5" aria-label="View The Ritual"><picture class="media"><source type="image/avif" srcset="images/gallery-ritual.avif"><source type="image/webp" srcset="images/gallery-ritual.webp"><img src="images/gallery-ritual.png" alt="Grooming ritual station" width="900" height="675" loading="lazy" decoding="async" data-full="images/gallery-ritual.png"></picture><span>The Ritual</span></button>
+      </div>
+    </section>
+
+    <!-- GOOGLE REVIEWS -->
+    <section class="reviews section" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <header class="section-head section-head--row reveal" data-reveal="up">
+          <div><span class="eyebrow">Google Reviews</span><h2 id="reviews-title" class="display">Trusted by <em>127+</em> Gentlemen</h2></div>
+          <div class="reviews__score" aria-label="4.9 out of 5 stars from 127 reviews"><span class="reviews__rating">4.9</span><span class="reviews__stars" aria-hidden="true">★★★★★</span></div>
+        </header>
+        <div class="reviews__grid reveal-stagger" data-reveal="stagger">
+          <article class="review glass"><header><strong>James Whitmore</strong><span>2 weeks ago</span></header><div class="review__stars" aria-label="5 stars">★★★★★</div><p>Unparalleled attention to detail. The best barbershop experience in Manhattan.</p></article>
+          <article class="review glass"><header><strong>Marcus Chen</strong><span>1 month ago</span></header><div class="review__stars" aria-label="5 stars">★★★★★</div><p>The hot towel shave alone is worth every penny. Absolutely world-class.</p></article>
+          <article class="review glass"><header><strong>David Ashford</strong><span>1 month ago</span></header><div class="review__stars" aria-label="5 stars">★★★★★</div><p>I've tried every premium barber in NYC. Gentleman's Cut is in a league of its own.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS CAROUSEL -->
+    <section class="testimonials section section--elevated" id="testimonials" aria-labelledby="testimonials-title">
+      <div class="container">
+        <header class="section-head section-head--center reveal" data-reveal="up"><span class="eyebrow">Client Voices</span><h2 id="testimonials-title" class="display">Testimonials</h2></header>
+        <div class="carousel reveal" data-reveal="up" id="carousel">
+          <div class="carousel__track">
+            <blockquote class="carousel__slide is-active"><p>"An experience that redefines what a barbershop can be — refined, personal, unforgettable."</p><footer><cite>Robert Langley</cite><span>Investment Banker</span></footer></blockquote>
+            <blockquote class="carousel__slide"><p>"The team understands precision. Every visit feels like a private appointment with an artist."</p><footer><cite>Thomas Greene</cite><span>Architect</span></footer></blockquote>
+            <blockquote class="carousel__slide"><p>"Impeccable service from arrival to finish. This is the standard all luxury brands should meet."</p><footer><cite>William Cross</cite><span>Film Producer</span></footer></blockquote>
+          </div>
+          <div class="carousel__ui"><button type="button" class="carousel__btn" id="carouselPrev" aria-label="Previous">←</button><div class="carousel__progress"><span id="carouselBar"></span></div><button type="button" class="carousel__btn" id="carouselNext" aria-label="Next">→</button></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INSTAGRAM -->
+    <section class="instagram section" id="instagram" aria-labelledby="instagram-title">
+      <div class="container">
+        <header class="section-head section-head--row reveal" data-reveal="up">
+          <div><span class="eyebrow">Social</span><h2 id="instagram-title" class="display">Follow <em>@gentlemanscut</em></h2></div>
+          <a href="#" class="btn btn--line btn--sm">View Profile</a>
+        </header>
+        <div class="instagram__grid reveal-stagger" data-reveal="stagger">
+          <a href="#" class="instagram__item hover-card"><picture class="media media--square"><source type="image/avif" srcset="images/instagram-1.avif"><source type="image/webp" srcset="images/instagram-1.webp"><img src="images/instagram-1.png" alt="Instagram post from Gentleman's Cut" width="600" height="600" loading="lazy" decoding="async"></picture></a>
+          <a href="#" class="instagram__item hover-card"><picture class="media media--square"><source type="image/avif" srcset="images/instagram-2.avif"><source type="image/webp" srcset="images/instagram-2.webp"><img src="images/instagram-2.png" alt="Instagram post from Gentleman's Cut" width="600" height="600" loading="lazy" decoding="async"></picture></a>
+          <a href="#" class="instagram__item hover-card"><picture class="media media--square"><source type="image/avif" srcset="images/instagram-3.avif"><source type="image/webp" srcset="images/instagram-3.webp"><img src="images/instagram-3.png" alt="Instagram post from Gentleman's Cut" width="600" height="600" loading="lazy" decoding="async"></picture></a>
+          <a href="#" class="instagram__item hover-card"><picture class="media media--square"><source type="image/avif" srcset="images/instagram-4.avif"><source type="image/webp" srcset="images/instagram-4.webp"><img src="images/instagram-4.png" alt="Instagram post from Gentleman's Cut" width="600" height="600" loading="lazy" decoding="async"></picture></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq section section--elevated" id="faq" aria-labelledby="faq-title">
+      <div class="container faq__layout">
+        <header class="section-head reveal" data-reveal="up"><span class="eyebrow">Questions</span><h2 id="faq-title" class="display">FAQ</h2><p class="lead">Everything you need before your first visit.</p></header>
+        <div class="accordion reveal" data-reveal="up" data-delay="1" id="accordion">
+          <div class="accordion__item"><button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="acc-1" id="acc-btn-1"><span>Do I need an appointment?</span><i class="accordion__icon" aria-hidden="true"></i></button><div class="accordion__panel" id="acc-1" role="region" aria-labelledby="acc-btn-1" hidden><p>Yes — we operate exclusively by appointment to ensure undivided attention for every client.</p></div></div>
+          <div class="accordion__item"><button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="acc-2" id="acc-btn-2"><span>What is your cancellation policy?</span><i class="accordion__icon" aria-hidden="true"></i></button><div class="accordion__panel" id="acc-2" role="region" aria-labelledby="acc-btn-2" hidden><p>We require 24 hours notice. Late cancellations may incur a fee.</p></div></div>
+          <div class="accordion__item"><button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="acc-3" id="acc-btn-3"><span>Do you offer gift certificates?</span><i class="accordion__icon" aria-hidden="true"></i></button><div class="accordion__panel" id="acc-3" role="region" aria-labelledby="acc-btn-3" hidden><p>Gift certificates are available for any service or amount — the perfect gift for any gentleman.</p></div></div>
+          <div class="accordion__item"><button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="acc-4" id="acc-btn-4"><span>Is parking available?</span><i class="accordion__icon" aria-hidden="true"></i></button><div class="accordion__panel" id="acc-4" role="region" aria-labelledby="acc-btn-4" hidden><p>Complimentary valet parking for all appointment holders during business hours.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING -->
+    <section class="booking section" id="booking" aria-labelledby="booking-title">
+      <div class="booking__bg parallax" data-speed="0.1">
+        <picture class="media media--hero"><source type="image/avif" srcset="images/booking.avif"><source type="image/webp" srcset="images/booking.webp"><img src="images/booking.png" alt="" width="1920" height="1280" loading="lazy" decoding="async" aria-hidden="true"></picture>
+        <div class="booking__shade"></div>
+      </div>
+      <div class="container booking__inner reveal" data-reveal="up">
+        <div class="booking__panel glass">
+          <span class="eyebrow">Reserve</span>
+          <h2 id="booking-title" class="display">Book Your <em>Experience</em></h2>
+          <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+          <form class="form" id="bookingForm" novalidate>
+            <input type="text" name="website" class="form__honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <div class="form__row">
+              <div class="field"><label for="name">Full Name</label><input id="name" name="name" type="text" required autocomplete="name" placeholder="John Smith"></div>
+              <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email" placeholder="john@email.com"></div>
+            </div>
+            <div class="form__row">
+              <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" required autocomplete="tel" placeholder="+1 (212) 555-0000"></div>
+              <div class="field"><label for="service">Service</label><select id="service" name="service" required><option value="">Select service</option><option value="Essential — $55">Essential — $55</option><option value="Prestige — $95">Prestige — $95</option><option value="Sovereign — $150">Sovereign — $150</option></select></div>
+            </div>
+            <div class="field"><label for="date">Preferred Date</label><input id="date" name="date" type="date" required></div>
+            <div class="field"><label for="notes">Notes <span class="optional">(optional)</span></label><textarea id="notes" name="notes" rows="3" placeholder="Any preferences or requests"></textarea></div>
+            <button type="submit" class="btn btn--gold btn--block magnetic" id="bookingSubmit"><span class="btn__label">Confirm Booking</span><span class="btn__spinner" hidden aria-hidden="true"></span></button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact section section--elevated" id="contact" aria-labelledby="contact-title">
+      <div class="container contact__layout">
+        <div class="contact__info reveal" data-reveal="up">
+          <span class="eyebrow">Visit</span>
+          <h2 id="contact-title" class="display">Contact</h2>
+          <address><p>742 Madison Avenue<br>New York, NY 10065</p><p><a href="tel:+12125551234">+1 (212) 555-1234</a></p><p><a href="mailto:hello@gentlemanscut.com">hello@gentlemanscut.com</a></p></address>
+          <dl class="hours"><div><dt>Mon – Fri</dt><dd>9 AM – 8 PM</dd></div><div><dt>Saturday</dt><dd>10 AM – 6 PM</dd></div><div><dt>Sunday</dt><dd>By Appointment</dd></div></dl>
+        </div>
+        <div class="contact__map reveal" data-reveal="up" data-delay="1">
+          <iframe title="Gentleman's Cut on Google Maps" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.041742887!2d-73.9664!3d40.7715!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c2588f04656323%3A0x4a67b51479d0728a!2s742%20Madison%20Ave%2C%20New%20York%2C%20NY%2010065!5e0!3m2!1sen!2sus!4v1710000000000!5m2!1sen!2sus" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <a href="#booking" class="fab" id="fab" aria-label="Book an appointment"><span>Book</span></a>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery preview" hidden>
+    <button type="button" class="lightbox__close" id="lightboxClose" aria-label="Close">&times;</button>
+    <button type="button" class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Previous image">←</button>
+    <figure class="lightbox__frame"><picture id="lightboxPicture"><source type="image/avif" id="lightboxAvif"><source type="image/webp" id="lightboxWebp"><img id="lightboxImg" src="images/hero.png" alt=""></picture><figcaption id="lightboxCaption"></figcaption></figure>
+    <button type="button" class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Next image">→</button>
+  </div>
+
+  <footer class="footer">
+    <div class="footer__top container">
+      <div class="footer__brand"><span class="nav__brand-mark">GC</span><p>Luxury grooming for the modern gentleman since 2018.</p></div>
+      <nav class="footer__nav" aria-label="Footer"><a href="#story">Story</a><a href="#services">Services</a><a href="#team">Team</a><a href="#products">Products</a><a href="#faq">FAQ</a><a href="#booking">Book</a></nav>
+      <form class="footer__newsletter" aria-label="Newsletter signup"><label for="newsletter">Stay refined</label><div><input id="newsletter" type="email" placeholder="Email address" autocomplete="email"><button type="submit" class="btn btn--gold btn--sm">Join</button></div></form>
+    </div>
+    <div class="footer__bottom container"><p>© 2026 Gentleman's Cut. All rights reserved.</p><div class="footer__social"><a href="#" aria-label="Instagram">IG</a><a href="#" aria-label="Facebook">FB</a></div></div>
+  </footer>
+
+  <script src="config.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
